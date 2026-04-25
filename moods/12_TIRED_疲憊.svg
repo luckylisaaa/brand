@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- ICS Iris Mood · TIRED 疲憊 · 該休息了 -->
+<svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+          <line x1="36" y1="30" x2="34" y2="16" stroke="#A51820" stroke-width="1.5" stroke-linecap="round" opacity="0.7"/>
+          <line x1="64" y1="30" x2="66" y2="16" stroke="#A51820" stroke-width="1.5" stroke-linecap="round" opacity="0.7"/>
+          <circle cx="34" cy="16" r="1.8" fill="#A51820" opacity="0.7"/><circle cx="66" cy="16" r="1.8" fill="#A51820" opacity="0.7"/>
+          <path d="M 45 28 L 49 16 L 55 28 Z" fill="none" stroke="#A51820" stroke-width="1.5" stroke-linejoin="round"/>
+          <path d="M 46 24 Q 50 22 54 24 M 47 21 Q 50 19 53 21" stroke="#A51820" stroke-width="1" fill="none" stroke-linecap="round"/>
+          <path d="M 32 45 Q 31 32 50 30 Q 69 32 68 45 Q 70 55 62 57 Q 64 62 60 64 Q 58 68 62 72 Q 58 74 56 70 Q 53 74 50 70 Q 47 74 44 70 Q 42 72 38 68 Q 36 70 35 64 Q 31 62 32 57 Q 28 55 32 45" fill="#FDFBF8" stroke="#A51820" stroke-width="1.5"/>
+          <path d="M 39 48 Q 44 52 48 48" stroke="#A51820" stroke-width="1.5" fill="none" stroke-linecap="round"/>
+          <path d="M 52 48 Q 57 52 61 48" stroke="#A51820" stroke-width="1.5" fill="none" stroke-linecap="round"/>
+          <ellipse cx="38" cy="58" rx="2.5" ry="1.5" fill="#A51820" opacity="0.4"/>
+          <ellipse cx="62" cy="58" rx="2.5" ry="1.5" fill="#A51820" opacity="0.4"/>
+          <ellipse cx="50" cy="64" rx="2" ry="1" fill="#A51820"/>
+          <text x="76" y="28" font-family="serif" font-size="6" font-weight="900" fill="#A51820">z</text>
+          <text x="82" y="22" font-family="serif" font-size="8" font-weight="900" fill="#A51820">z</text>
+          <text x="89" y="16" font-family="serif" font-size="10" font-weight="900" fill="#A51820">Z</text>
+          <circle cx="42" cy="78" r="2" fill="#FDFBF8" stroke="#A51820" stroke-width="1.5"/>
+          <circle cx="50" cy="82" r="2.5" fill="#FDFBF8" stroke="#A51820" stroke-width="1.5"/>
+          <circle cx="58" cy="78" r="2" fill="#FDFBF8" stroke="#A51820" stroke-width="1.5"/>
+          <rect x="40" y="88" width="20" height="10" rx="1.5" fill="#A51820"/>
+        </svg>
